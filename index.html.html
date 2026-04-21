@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chemistry Project | Chemical Equilibrium & Gases</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        h1 {
+            text-align: center;
+            color: white;
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .subtitle {
+            text-align: center;
+            color: rgba(255,255,255,0.9);
+            margin-bottom: 40px;
+            font-size: 1.1rem;
+        }
+
+        /* Two column layout */
+        .topics-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            margin-bottom: 30px;
+        }
+
+        /* Cards */
+        .topic-card {
+            background: white;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+            transition: transform 0.3s ease;
+        }
+
+        .topic-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card-header {
+            padding: 25px;
+            text-align: center;
+        }
+
+        .equilibrium-header {
+            background: linear-gradient(135deg, #11998e, #38ef7d);
+        }
+
+        .gases-header {
+            background: linear-gradient(135deg, #3494e6, #ec6ead);
+        }
+
+        .card-header h2 {
+            color: white;
+            font-size: 1.8rem;
+            margin-bottom: 10px;
+        }
+
+        .card-header p {
+            color: rgba(255,255,255,0.9);
+            font-style: italic;
+        }
+
+        /* Content sections */
+        .content-section {
+            padding: 20px;
+            border-bottom: 1px solid #e0e0e0;
+        }
+
+        .content-section:last-child {
+            border-bottom: none;
+        }
+
+        .section-title {
+            font-size: 1.3rem;
+            font-weight: bold;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .section-icon {
+            font-size: 1.5rem;
+        }
+
+        .poster-title { color: #e74c3c; }
+        .presentation-title { color: #9b59b6; }
+        .video-title { color: #3498db; }
+        .testbank-title { color: #2ecc71; }
+        .pdf-title { color: #e67e22; }
+
+        .link-container {
+            background: #f8f9fa;
+            border-radius: 12px;
+            padding: 15px;
+            margin-top: 10px;
+        }
+
+        .drive-link {
+            display: inline-block;
+            background: #4285f4;
+            color: white;
+            text-decoration: none;
+            padding: 12px 24px;
+            border-radius: 8px;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            margin: 5px 0;
+        }
+
+        .drive-link:hover {
+            background: #3367d6;
+            transform: translateX(5px);
+            box-shadow: 0 4px 12px rgba(66,133,244,0.3);
+        }
+
+        .note {
+            background: #fff3cd;
+            border-left: 4px solid #ffc107;
+            padding: 12px;
+            margin-bottom: 15px;
+            border-radius: 8px;
+            font-size: 0.9rem;
+            color: #856404;
+        }
+
+        .btn-copy {
+            background: #28a745;
+            color: white;
+            border: none;
+            padding: 5px 10px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 0.8rem;
+            margin-left: 10px;
+        }
+
+        .btn-copy:hover {
+            background: #218838;
+        }
+
+        @media (max-width: 768px) {
+            .topics-grid {
+                grid-template-columns: 1fr;
+            }
+            h1 {
+                font-size: 1.8rem;
+            }
+        }
+
+        footer {
+            text-align: center;
+            color: white;
+            margin-top: 40px;
+            padding: 20px;
+            opacity: 0.8;
+        }
+
+        .badge {
+            display: inline-block;
+            background: rgba(255,255,255,0.2);
+            padding: 3px 8px;
+            border-radius: 12px;
+            font-size: 0.7rem;
+            margin-left: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🧪 Chemistry Project</h1>
+        <div class="subtitle">Chemical Equilibrium & The Invisible Ocean (Gases)</div>
+
+        <div class="topics-grid">
+            <!-- CHEMICAL EQUILIBRIUM CARD -->
+            <div class="topic-card">
+                <div class="card-header equilibrium-header">
+                    <h2>⚖️ Chemical Equilibrium</h2>
+                    <p>Dynamic balance in chemical reactions</p>
+                </div>
+
+                <!-- Poster Section -->
+                <div class="content-section">
+                    <div class="section-title">
+                        <span class="section-icon">🖼️</span>
+                        <span class="poster-title">Poster</span>
+                    </div>
+                    <div class="link-container">
+                        <a href="https://drive.google.com/drive/folders/1w8YfAp3XI7P_tjgItFkQpus8TX7qj1AX?usp=drive_link" 
+                           target="_blank" 
+                           class="drive-link">
+                            📌 View Chemical Equilibrium Poster
+                        </a>
+                        <button class="btn-copy" onclick="copyToClipboard('https://drive.google.com/drive/folders/1w8YfAp3XI7P_tjgItFkQpus8TX7qj1AX?usp=drive_link')">Copy Link</button>
+                    </div>
+                </div>
+
+                <!-- Presentation Section -->
+                <div class="content-section">
+                    <div class="section-title">
+                        <span class="section-icon">📊</span>
+                        <span class="presentation-title">Presentation</span>
+                    </div>
+                    <div class="link-container">
+                        <a href="https://drive.google.com/drive/folders/1QQ0S61SAa2ZLE60m_SEv7OZYcIBGoeu8?usp=drive_link" 
+                           target="_blank" 
+                           class="drive-link">
+                            📽️ View Equilibrium Presentation
+                        </a>
+                        <button class="btn-copy" onclick="copyToClipboard('https://drive.google.com/drive/folders/1QQ0S61SAa2ZLE60m_SEv7OZYcIBGoeu8?usp=drive_link')">Copy Link</button>
+                        <div class="note" style="margin-top: 10px;">
+                            📝 <strong>Note:</strong> PowerPoint/Google Slides presentation for Chemical Equilibrium
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Video Section -->
+                <div class="content-section">
+                    <div class="section-title">
+                        <span class="section-icon">🎥</span>
+                        <span class="video-title">Video</span>
+                    </div>
+                    <div class="link-container">
+                        <a href="https://drive.google.com/drive/folders/1ji0-S5-OBLRak5fr6RKjlkqRQ4CZP-ca?usp=drive_link" 
+                           target="_blank" 
+                           class="drive-link">
+                            ▶️ Watch Chemical Equilibrium Video
+                        </a>
+                        <button class="btn-copy" onclick="copyToClipboard('https://drive.google.com/drive/folders/1ji0-S5-OBLRak5fr6RKjlkqRQ4CZP-ca?usp=drive_link')">Copy Link</button>
+                        <div class="note" style="margin-top: 10px;">
+                            📝 <strong>Note:</strong> Video: Chemical_Equilibrium.mp4 (28.3 MB)
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Test Bank Section -->
+                <div class="content-section">
+                    <div class="section-title">
+                        <span class="section-icon">📝</span>
+                        <span class="testbank-title">Test Bank</span>
+                    </div>
+                    <div class="link-container">
+                        <a href="https://drive.google.com/drive/folders/1_UGjiHRmwW224v5KXkSc6qFNHon1hNvv?usp=drive_link" 
+                           target="_blank" 
+                           class="drive-link">
+                            📚 Access Test Bank - Equilibrium
+                        </a>
+                        <button class="btn-copy" onclick="copyToClipboard('https://drive.google.com/drive/folders/1_UGjiHRmwW224v5KXkSc6qFNHon1hNvv?usp=drive_link')">Copy Link</button>
+                    </div>
+                </div>
+
+                <!-- PDF Section (Placeholder - add your PDF link) -->
+                <div class="content-section">
+                    <div class="section-title">
+                        <span class="section-icon">📄</span>
+                        <span class="pdf-title">PDF Resources</span>
+                    </div>
+                    <div class="link-container">
+                        <div class="note">
+                            🔗 <strong>PDF Link Area:</strong> Add your Google Drive PDF link here when ready
+                        </div>
+                        <input type="text" id="pdfEquilibriumLink" placeholder="Paste PDF link here" 
+                               style="width: 100%; padding: 8px; margin-top: 10px; border: 1px solid #ddd; border-radius: 5px;">
+                        <button onclick="updatePdfLink('equilibrium')" style="margin-top: 10px; background: #e67e22; color: white; border: none; padding: 8px 15px; border-radius: 5px; cursor: pointer;">
+                            Save PDF Link
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- GASES (INVISIBLE OCEAN) CARD -->
+            <div class="topic-card">
+                <div class="card-header gases-header">
+                    <h2>🌊 The Invisible Ocean</h2>
+                    <p>Gas Laws & Behavior</p>
+                </div>
+
+                <!-- Poster Section -->
+                <div class="content-section">
+                    <div class="section-title">
+                        <span class="section-icon">🖼️</span>
+                        <span class="poster-title">Poster</span>
+                    </div>
+                    <div class="link-container">
+                        <a href="https://drive.google.com/drive/folders/1jieQGRc3HU4e7_3d8ZvhabOyOJZwybA8?usp=drive_link" 
+                           target="_blank" 
+                           class="drive-link">
+                            📌 View Gases Poster
+                        </a>
+                        <button class="btn-copy" onclick="copyToClipboard('https://drive.google.com/drive/folders/1jieQGRc3HU4e7_3d8ZvhabOyOJZwybA8?usp=drive_link')">Copy Link</button>
+                    </div>
+                </div>
+
+                <!-- Presentation Section -->
+                <div class="content-section">
+                    <div class="section-title">
+                        <span class="section-icon">📊</span>
+                        <span class="presentation-title">Presentation</span>
+                    </div>
+                    <div class="link-container">
+                        <a href="https://drive.google.com/drive/folders/1Z0ESfpdMkO7KPN0gG6sCITy5ldbXY2yL?usp=sharing" 
+                           target="_blank" 
+                           class="drive-link">
+                            📽️ View Gases Presentation
+                        </a>
+                        <button class="btn-copy" onclick="copyToClipboard('https://drive.google.com/drive/folders/1Z0ESfpdMkO7KPN0gG6sCITy5ldbXY2yL?usp=sharing')">Copy Link</button>
+                        <div class="note" style="margin-top: 10px;">
+                            📝 <strong>Note:</strong> PowerPoint/Google Slides presentation for Gas Laws
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Video Section -->
+                <div class="content-section">
+                    <div class="section-title">
+                        <span class="section-icon">🎥</span>
+                        <span class="video-title">Video</span>
+                    </div>
+                    <div class="link-container">
+                        <a href="https://drive.google.com/drive/folders/1lz8uTppkACPV-EuaYKuIm89V_4lvrRlU?usp=drive_link" 
+                           target="_blank" 
+                           class="drive-link">
+                            ▶️ Watch Gas Laws Video
+                        </a>
+                        <button class="btn-copy" onclick="copyToClipboard('https://drive.google.com/drive/folders/1lz8uTppkACPV-EuaYKuIm89V_4lvrRlU?usp=drive_link')">Copy Link</button>
+                        <div class="note" style="margin-top: 10px;">
+                            📝 <strong>Note:</strong> Video: The_Gas_Laws.mp4 (39.9 MB)
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Test Bank Section -->
+                <div class="content-section">
+                    <div class="section-title">
+                        <span class="section-icon">📝</span>
+                        <span class="testbank-title">Test Bank</span>
+                    </div>
+                    <div class="link-container">
+                        <a href="https://drive.google.com/drive/folders/1F-_qoIRO1uIzW3_mjYsHpHU5yEtLa1k8?usp=drive_link" 
+                           target="_blank" 
+                           class="drive-link">
+                            📚 Access Test Bank - Gases
+                        </a>
+                        <button class="btn-copy" onclick="copyToClipboard('https://drive.google.com/drive/folders/1F-_qoIRO1uIzW3_mjYsHpHU5yEtLa1k8?usp=drive_link')">Copy Link</button>
+                    </div>
+                </div>
+
+                <!-- PDF Section (Placeholder - add your PDF link) -->
+                <div class="content-section">
+                    <div class="section-title">
+                        <span class="section-icon">📄</span>
+                        <span class="pdf-title">PDF Resources</span>
+                    </div>
+                    <div class="link-container">
+                        <div class="note">
+                            🔗 <strong>PDF Link Area:</strong> Add your Google Drive PDF link here when ready
+                        </div>
+                        <input type="text" id="pdfGasesLink" placeholder="Paste PDF link here" 
+                               style="width: 100%; padding: 8px; margin-top: 10px; border: 1px solid #ddd; border-radius: 5px;">
+                        <button onclick="updatePdfLink('gases')" style="margin-top: 10px; background: #e67e22; color: white; border: none; padding: 8px 15px; border-radius: 5px; cursor: pointer;">
+                            Save PDF Link
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Summary Section -->
+        <div class="topic-card" style="background: white; border-radius: 20px; padding: 25px; margin-top: 20px;">
+            <h3 style="margin-bottom: 15px; color: #333;">📋 Quick Access - All Links</h3>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px;">
+                <div>
+                    <strong style="color: #11998e;">⚖️ Chemical Equilibrium:</strong><br>
+                    🖼️ <a href="https://drive.google.com/drive/folders/1w8YfAp3XI7P_tjgItFkQpus8TX7qj1AX?usp=drive_link" target="_blank" style="color: #4285f4;">Poster</a><br>
+                    📊 <a href="https://drive.google.com/drive/folders/1QQ0S61SAa2ZLE60m_SEv7OZYcIBGoeu8?usp=drive_link" target="_blank" style="color: #4285f4;">Presentation</a><br>
+                    🎥 <a href="https://drive.google.com/drive/folders/1ji0-S5-OBLRak5fr6RKjlkqRQ4CZP-ca?usp=drive_link" target="_blank" style="color: #4285f4;">Video</a><br>
+                    📝 <a href="https://drive.google.com/drive/folders/1_UGjiHRmwW224v5KXkSc6qFNHon1hNvv?usp=drive_link" target="_blank" style="color: #4285f4;">Test Bank</a>
+                </div>
+                <div>
+                    <strong style="color: #3494e6;">🌊 Gases (Invisible Ocean):</strong><br>
+                    🖼️ <a href="https://drive.google.com/drive/folders/1jieQGRc3HU4e7_3d8ZvhabOyOJZwybA8?usp=drive_link" target="_blank" style="color: #4285f4;">Poster</a><br>
+                    📊 <a href="https://drive.google.com/drive/folders/1Z0ESfpdMkO7KPN0gG6sCITy5ldbXY2yL?usp=sharing" target="_blank" style="color: #4285f4;">Presentation</a><br>
+                    🎥 <a href="https://drive.google.com/drive/folders/1lz8uTppkACPV-EuaYKuIm89V_4lvrRlU?usp=drive_link" target="_blank" style="color: #4285f4;">Video</a><br>
+                    📝 <a href="https://drive.google.com/drive/folders/1F-_qoIRO1uIzW3_mjYsHpHU5yEtLa1k8?usp=drive_link" target="_blank" style="color: #4285f4;">Test Bank</a>
+                </div>
+            </div>
+        </div>
+
+        <footer>
+            <p>📁 All resources hosted on Google Drive | Click any link to access materials</p>
+            <p style="font-size: 0.8rem; margin-top: 10px;">🎯 Includes: Poster • Presentation • Video • Test Bank • PDF</p>
+        </footer>
+    </div>
+
+    <script>
+        function copyToClipboard(text) {
+            navigator.clipboard.writeText(text).then(() => {
+                alert('✅ Link copied to clipboard!');
+            }).catch(() => {
+                alert('❌ Failed to copy link');
+            });
+        }
+
+        function updatePdfLink(topic) {
+            let link;
+            if (topic === 'equilibrium') {
+                link = document.getElementById('pdfEquilibriumLink').value;
+                if (link) {
+                    localStorage.setItem('pdfEquilibrium', link);
+                    alert('✅ PDF link saved for Chemical Equilibrium! Page will now show the link.');
+                    location.reload();
+                } else {
+                    alert('⚠️ Please paste a valid link first');
+                }
+            } else if (topic === 'gases') {
+                link = document.getElementById('pdfGasesLink').value;
+                if (link) {
+                    localStorage.setItem('pdfGases', link);
+                    alert('✅ PDF link saved for Gases! Page will now show the link.');
+                    location.reload();
+                } else {
+                    alert('⚠️ Please paste a valid link first');
+                }
+            }
+        }
+
+        // Load saved PDF links on page load
+        window.addEventListener('load', function() {
+            const savedEquilibriumPdf = localStorage.getItem('pdfEquilibrium');
+            const savedGasesPdf = localStorage.getItem('pdfGases');
+            
+            if (savedEquilibriumPdf) {
+                const equilibriumCard = document.querySelector('.equilibrium-header').parentElement;
+                const pdfSection = equilibriumCard.querySelectorAll('.content-section')[4];
+                const linkContainer = pdfSection.querySelector('.link-container');
+                // Remove the input box and button, replace with actual link
+                const inputBox = pdfSection.querySelector('input');
+                const saveButton = pdfSection.querySelector('button');
+                const noteDiv = pdfSection.querySelector('.note');
+                
+                if (inputBox && saveButton && !linkContainer.querySelector('.saved-pdf-link')) {
+                    inputBox.style.display = 'none';
+                    saveButton.style.display = 'none';
+                    noteDiv.innerHTML = '📄 <strong>PDF Available:</strong>';
+                    const newLink = document.createElement('a');
+                    newLink.href = savedEquilibriumPdf;
+                    newLink.target = '_blank';
+                    newLink.className = 'drive-link saved-pdf-link';
+                    newLink.innerHTML = '📖 View PDF Resources';
+                    newLink.style.marginTop = '10px';
+                    linkContainer.appendChild(newLink);
+                    const copyBtn = document.createElement('button');
+                    copyBtn.className = 'btn-copy';
+                    copyBtn.textContent = 'Copy Link';
+                    copyBtn.onclick = () => copyToClipboard(savedEquilibriumPdf);
+                    linkContainer.appendChild(copyBtn);
+                }
+            }
+            
+            if (savedGasesPdf) {
+                const gasesCard = document.querySelector('.gases-header').parentElement;
+                const pdfSection = gasesCard.querySelectorAll('.content-section')[4];
+                const linkContainer = pdfSection.querySelector('.link-container');
+                const inputBox = pdfSection.querySelector('input');
+                const saveButton = pdfSection.querySelector('button');
+                const noteDiv = pdfSection.querySelector('.note');
+                
+                if (inputBox && saveButton && !linkContainer.querySelector('.saved-pdf-link')) {
+                    inputBox.style.display = 'none';
+                    saveButton.style.display = 'none';
+                    noteDiv.innerHTML = '📄 <strong>PDF Available:</strong>';
+                    const newLink = document.createElement('a');
+                    newLink.href = savedGasesPdf;
+                    newLink.target = '_blank';
+                    newLink.className = 'drive-link saved-pdf-link';
+                    newLink.innerHTML = '📖 View PDF Resources';
+                    newLink.style.marginTop = '10px';
+                    linkContainer.appendChild(newLink);
+                    const copyBtn = document.createElement('button');
+                    copyBtn.className = 'btn-copy';
+                    copyBtn.textContent = 'Copy Link';
+                    copyBtn.onclick = () => copyToClipboard(savedGasesPdf);
+                    linkContainer.appendChild(copyBtn);
+                }
+            }
+        });
+    </script>
+</body>
+</html>
